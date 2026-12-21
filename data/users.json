@@ -20,5 +20,12 @@
     "role": "premium",
     "exp": "2026-12-22T15:59:13.589Z",
     "createdAt": "2026-12-21T15:59:13.590Z"
+  },
+  {
+    "username": "rull-sture26",
+    "passwordHash": "0848481982ca33c50b16a26d68dd0e417570b8a40cea703ba3580418f135b507",
+    "role": "free",
+    "exp": null,
+    "createdAt": "2026-12-21T16:29:51.090Z"
   }
 ]
