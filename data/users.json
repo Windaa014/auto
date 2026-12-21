@@ -5,5 +5,12 @@
     "role": "admin",
     "exp": "Lifetime",
     "createdAt": "2026-12-21T06:33:35.405Z"
+  },
+  {
+    "username": "tes1",
+    "passwordHash": "6cae703bef6026acdad3bcb63361cb09fc5f9f9657c239ff36200b151b606d1e",
+    "role": "free",
+    "exp": "2026-12-28T06:34:30.509Z",
+    "createdAt": "2026-12-21T06:34:30.909Z"
   }
 ]
