@@ -76,5 +76,12 @@
     "role": "premium",
     "exp": "2026-12-23T00:59:09.735Z",
     "createdAt": "2026-12-22T00:59:09.736Z"
+  },
+  {
+    "username": "akbar",
+    "passwordHash": "dc436b5fe1955ec4d9c894f1edd46a00f26a33b320e90dfa006fb1bdb05255b8",
+    "role": "free",
+    "exp": null,
+    "createdAt": "2026-12-22T01:15:21.230Z"
   }
 ]
