@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "username": "admin",
+    "passwordHash": "5cdb0fe11e1851b7d8a6c0c09b9ffcedae2e937dbc2a980a1be1595352ab1e2d",
+    "role": "admin",
+    "exp": "Lifetime",
+    "createdAt": "2026-12-22T13:24:30.889Z"
+  }
+]
