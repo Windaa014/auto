@@ -83,5 +83,12 @@
     "role": "free",
     "exp": null,
     "createdAt": "2026-12-22T01:15:21.230Z"
+  },
+  {
+    "username": "deanvtt",
+    "passwordHash": "ce5f6676c7e44a0f729e730fd146ac83c4727c773b86e6825e172ee2738374b5",
+    "role": "free",
+    "exp": null,
+    "createdAt": "2026-12-22T02:41:55.588Z"
   }
 ]
