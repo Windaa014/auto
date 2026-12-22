@@ -4,6 +4,21 @@
     "passwordHash": "5034dd81f48c72c6e405c5837cb79a0c80ed236a2962b7901e24baf94694c43c",
     "role": "admin",
     "exp": "Lifetime",
-    "createdAt": "2026-12-22T13:10:02.293Z"
+    "createdAt": "2026-12-22T13:10:02.293Z",
+    "generateCount": {
+      "daily": {
+        "date": "2026-12-22",
+        "count": 1
+      },
+      "weekly": {
+        "start": "2026-12-21",
+        "count": 1
+      },
+      "monthly": {
+        "month": "2026-12",
+        "count": 1
+      },
+      "total": 1
+    }
   }
 ]
