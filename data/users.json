@@ -49,5 +49,27 @@
       "total": 0
     },
     "createdAt": "2026-12-22T14:51:19.114Z"
+  },
+  {
+    "username": "pyuriii",
+    "passwordHash": "e8ee6429fd9dd871b9ae0ddbd684a91f99ab5a30e8b237f522a376c31b991bb7",
+    "role": "free",
+    "exp": null,
+    "generateCount": {
+      "daily": {
+        "date": "2026-12-23",
+        "count": 0
+      },
+      "weekly": {
+        "start": "",
+        "count": 0
+      },
+      "monthly": {
+        "month": "",
+        "count": 0
+      },
+      "total": 0
+    },
+    "createdAt": "2026-12-23T03:39:28.237Z"
   }
 ]
