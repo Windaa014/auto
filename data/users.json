@@ -108,5 +108,27 @@
       "total": 0
     },
     "createdAt": "2026-12-23T09:22:04.053Z"
+  },
+  {
+    "username": "febrianstore",
+    "passwordHash": "ac82e41a66eac0a92860d58b2964ca4334759b81cdd77d6e57bf754e52f4f4c8",
+    "role": "free",
+    "exp": null,
+    "generateCount": {
+      "daily": {
+        "date": "2026-12-23",
+        "count": 0
+      },
+      "weekly": {
+        "start": "",
+        "count": 0
+      },
+      "monthly": {
+        "month": "",
+        "count": 0
+      },
+      "total": 0
+    },
+    "createdAt": "2026-12-23T15:01:52.182Z"
   }
 ]
