@@ -71,5 +71,27 @@
       "total": 0
     },
     "createdAt": "2026-12-23T03:39:28.237Z"
+  },
+  {
+    "username": "ibaszzz",
+    "passwordHash": "334fea61444753165475138823f19b99b8f832465595e978c4e830f0aa876f93",
+    "role": "premium",
+    "exp": "2026-12-26T09:22:04.052Z",
+    "generateCount": {
+      "daily": {
+        "date": "2026-12-23",
+        "count": 0
+      },
+      "weekly": {
+        "start": "",
+        "count": 0
+      },
+      "monthly": {
+        "month": "",
+        "count": 0
+      },
+      "total": 0
+    },
+    "createdAt": "2026-12-23T09:22:04.053Z"
   }
 ]
