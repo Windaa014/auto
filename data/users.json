@@ -53,8 +53,8 @@
   {
     "username": "pyuriii",
     "passwordHash": "e8ee6429fd9dd871b9ae0ddbd684a91f99ab5a30e8b237f522a376c31b991bb7",
-    "role": "free",
-    "exp": null,
+    "role": "premium",
+    "exp": "2026-12-24T11:20:21.507Z",
     "generateCount": {
       "daily": {
         "date": "2026-12-23",
