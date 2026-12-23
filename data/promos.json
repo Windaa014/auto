@@ -4,13 +4,19 @@
     "type": "pro_3day",
     "durationDays": 3,
     "expiresAt": "2026-12-24T13:30:00.000Z",
-    "used": 1,
+    "used": 2,
     "usedBy": [
       {
         "username": "baimstore",
         "role": "premium",
         "exp": "2026-12-25T14:51:19.114Z",
         "usedAt": "2026-12-22T14:51:20.440Z"
+      },
+      {
+        "username": "ibaszzz",
+        "role": "premium",
+        "exp": "2026-12-26T09:22:04.052Z",
+        "usedAt": "2026-12-23T09:22:05.358Z"
       }
     ],
     "createdAt": "2026-12-22T13:31:05.116Z",
