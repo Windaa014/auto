@@ -7,18 +7,18 @@
     "createdAt": "2026-12-22T13:24:30.889Z",
     "generateCount": {
       "daily": {
-        "date": "2026-12-23",
+        "date": "2026-12-26",
         "count": 1
       },
       "weekly": {
         "start": "2026-12-21",
-        "count": 1
+        "count": 2
       },
       "monthly": {
         "month": "2026-12",
-        "count": 1
+        "count": 2
       },
-      "total": 1
+      "total": 2
     }
   },
   {
