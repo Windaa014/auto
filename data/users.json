@@ -152,5 +152,27 @@
       "total": 0
     },
     "createdAt": "2026-12-26T09:12:21.955Z"
+  },
+  {
+    "username": "ddnanzxy",
+    "passwordHash": "720cc0103594cd2c0880d1d8d584c1fda452736d532746426e7bf606187f4ab1",
+    "role": "free",
+    "exp": null,
+    "generateCount": {
+      "daily": {
+        "date": "2026-12-26",
+        "count": 0
+      },
+      "weekly": {
+        "start": "",
+        "count": 0
+      },
+      "monthly": {
+        "month": "",
+        "count": 0
+      },
+      "total": 0
+    },
+    "createdAt": "2026-12-26T17:20:42.936Z"
   }
 ]
