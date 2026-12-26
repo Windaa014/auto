@@ -130,5 +130,27 @@
       "total": 0
     },
     "createdAt": "2026-12-23T15:01:52.182Z"
+  },
+  {
+    "username": "rapp",
+    "passwordHash": "502dcffc500555af708e2f6605db217423995d0956edb115eace73e3ca01ce91",
+    "role": "free",
+    "exp": null,
+    "generateCount": {
+      "daily": {
+        "date": "2026-12-26",
+        "count": 0
+      },
+      "weekly": {
+        "start": "",
+        "count": 0
+      },
+      "monthly": {
+        "month": "",
+        "count": 0
+      },
+      "total": 0
+    },
+    "createdAt": "2026-12-26T09:12:21.955Z"
   }
 ]
