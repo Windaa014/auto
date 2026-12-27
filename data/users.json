@@ -8,17 +8,17 @@
     "generateCount": {
       "daily": {
         "date": "2026-12-27",
-        "count": 1
+        "count": 2
       },
       "weekly": {
         "start": "2026-12-21",
-        "count": 3
+        "count": 4
       },
       "monthly": {
         "month": "2026-12",
-        "count": 3
+        "count": 4
       },
-      "total": 3
+      "total": 4
     }
   },
   {
