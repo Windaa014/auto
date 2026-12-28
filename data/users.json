@@ -19,7 +19,10 @@
         "count": 12
       },
       "total": 12
-    }
+    },
+    "referralCode": "6F33DF86",
+    "referrals": [],
+    "referralCount": 0
   },
   {
     "username": "nabilokta.",
@@ -41,7 +44,10 @@
       },
       "total": 0
     },
-    "createdAt": "2026-12-22T13:52:56.230Z"
+    "createdAt": "2026-12-22T13:52:56.230Z",
+    "referralCode": "61EE3DD4",
+    "referrals": [],
+    "referralCount": 0
   },
   {
     "username": "baimstore",
@@ -63,7 +69,10 @@
       },
       "total": 0
     },
-    "createdAt": "2026-12-22T14:51:19.114Z"
+    "createdAt": "2026-12-22T14:51:19.114Z",
+    "referralCode": "93435872",
+    "referrals": [],
+    "referralCount": 0
   },
   {
     "username": "pyuriii",
@@ -85,7 +94,10 @@
       },
       "total": 0
     },
-    "createdAt": "2026-12-23T03:39:28.237Z"
+    "createdAt": "2026-12-23T03:39:28.237Z",
+    "referralCode": "A1600D50",
+    "referrals": [],
+    "referralCount": 0
   },
   {
     "username": "ibaszzz",
@@ -107,7 +119,10 @@
       },
       "total": 0
     },
-    "createdAt": "2026-12-23T09:22:04.053Z"
+    "createdAt": "2026-12-23T09:22:04.053Z",
+    "referralCode": "91FD39DF",
+    "referrals": [],
+    "referralCount": 0
   },
   {
     "username": "febrianstore",
@@ -129,7 +144,10 @@
       },
       "total": 0
     },
-    "createdAt": "2026-12-23T15:01:52.182Z"
+    "createdAt": "2026-12-23T15:01:52.182Z",
+    "referralCode": "BA0A0EF6",
+    "referrals": [],
+    "referralCount": 0
   },
   {
     "username": "rapp",
@@ -151,7 +169,10 @@
       },
       "total": 0
     },
-    "createdAt": "2026-12-26T09:12:21.955Z"
+    "createdAt": "2026-12-26T09:12:21.955Z",
+    "referralCode": "F8D7492E",
+    "referrals": [],
+    "referralCount": 0
   },
   {
     "username": "ddnanzxy",
@@ -173,7 +194,10 @@
       },
       "total": 0
     },
-    "createdAt": "2026-12-26T17:20:42.936Z"
+    "createdAt": "2026-12-26T17:20:42.936Z",
+    "referralCode": "ADC9E146",
+    "referrals": [],
+    "referralCount": 0
   },
   {
     "username": "ddzima",
@@ -195,7 +219,10 @@
       },
       "total": 0
     },
-    "createdAt": "2026-12-26T17:30:27.561Z"
+    "createdAt": "2026-12-26T17:30:27.561Z",
+    "referralCode": "C0EE1726",
+    "referrals": [],
+    "referralCount": 0
   },
   {
     "username": "azen",
@@ -217,6 +244,35 @@
       },
       "total": 0
     },
-    "createdAt": "2026-12-28T17:02:08.626Z"
+    "createdAt": "2026-12-28T17:02:08.626Z",
+    "referralCode": "FBFB0BCE",
+    "referrals": [],
+    "referralCount": 0
+  },
+  {
+    "username": "azan",
+    "passwordHash": "6594ba0e8e3be42f3cdc6b31abb8981a09993fd9aba4ef0a6bb2883914e71fe6",
+    "role": "free",
+    "exp": null,
+    "referralCode": "81EA4FDC",
+    "referredBy": null,
+    "referrals": [],
+    "referralCount": 0,
+    "generateCount": {
+      "daily": {
+        "date": "2026-12-28",
+        "count": 0
+      },
+      "weekly": {
+        "start": "",
+        "count": 0
+      },
+      "monthly": {
+        "month": "",
+        "count": 0
+      },
+      "total": 0
+    },
+    "createdAt": "2026-12-28T23:57:09.159Z"
   }
 ]
