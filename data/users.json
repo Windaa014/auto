@@ -196,5 +196,27 @@
       "total": 0
     },
     "createdAt": "2026-12-26T17:30:27.561Z"
+  },
+  {
+    "username": "azen",
+    "passwordHash": "6115108b467a3e8232d085b5d48dae786935009a12fb58c9f2855133e67d14dc",
+    "role": "free",
+    "exp": null,
+    "generateCount": {
+      "daily": {
+        "date": "2026-12-28",
+        "count": 0
+      },
+      "weekly": {
+        "start": "",
+        "count": 0
+      },
+      "monthly": {
+        "month": "",
+        "count": 0
+      },
+      "total": 0
+    },
+    "createdAt": "2026-12-28T17:02:08.626Z"
   }
 ]
