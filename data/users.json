@@ -248,31 +248,5 @@
     "referralCode": "FBFB0BCE",
     "referrals": [],
     "referralCount": 0
-  },
-  {
-    "username": "azan",
-    "passwordHash": "6594ba0e8e3be42f3cdc6b31abb8981a09993fd9aba4ef0a6bb2883914e71fe6",
-    "role": "free",
-    "exp": null,
-    "referralCode": "81EA4FDC",
-    "referredBy": null,
-    "referrals": [],
-    "referralCount": 0,
-    "generateCount": {
-      "daily": {
-        "date": "2026-12-28",
-        "count": 0
-      },
-      "weekly": {
-        "start": "",
-        "count": 0
-      },
-      "monthly": {
-        "month": "",
-        "count": 0
-      },
-      "total": 0
-    },
-    "createdAt": "2026-12-28T23:57:09.159Z"
   }
 ]
