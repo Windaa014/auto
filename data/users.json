@@ -30,31 +30,6 @@
     "passwordChangedAt": "2026-12-29T09:44:57.765Z"
   },
   {
-    "username": "ddzima",
-    "passwordHash": "845e09943de6090f3a48ab96433c283155160a986d7f7680ff519a8612ee426e",
-    "role": "free",
-    "exp": null,
-    "generateCount": {
-      "daily": {
-        "date": "2026-12-26",
-        "count": 0
-      },
-      "weekly": {
-        "start": "",
-        "count": 0
-      },
-      "monthly": {
-        "month": "",
-        "count": 0
-      },
-      "total": 0
-    },
-    "createdAt": "2026-12-26T17:30:27.561Z",
-    "referralCode": "C0EE1726",
-    "referrals": [],
-    "referralCount": 0
-  },
-  {
     "username": "azen",
     "passwordHash": "6115108b467a3e8232d085b5d48dae786935009a12fb58c9f2855133e67d14dc",
     "role": "free",
