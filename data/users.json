@@ -30,31 +30,6 @@
     "passwordChangedAt": "2026-12-29T09:44:57.765Z"
   },
   {
-    "username": "febrianstore",
-    "passwordHash": "ac82e41a66eac0a92860d58b2964ca4334759b81cdd77d6e57bf754e52f4f4c8",
-    "role": "free",
-    "exp": null,
-    "generateCount": {
-      "daily": {
-        "date": "2026-12-23",
-        "count": 0
-      },
-      "weekly": {
-        "start": "",
-        "count": 0
-      },
-      "monthly": {
-        "month": "",
-        "count": 0
-      },
-      "total": 0
-    },
-    "createdAt": "2026-12-23T15:01:52.182Z",
-    "referralCode": "BA0A0EF6",
-    "referrals": [],
-    "referralCount": 0
-  },
-  {
     "username": "rapp",
     "passwordHash": "502dcffc500555af708e2f6605db217423995d0956edb115eace73e3ca01ce91",
     "role": "free",
