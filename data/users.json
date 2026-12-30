@@ -30,31 +30,6 @@
     "passwordChangedAt": "2026-12-29T09:44:57.765Z"
   },
   {
-    "username": "ddnanzxy",
-    "passwordHash": "720cc0103594cd2c0880d1d8d584c1fda452736d532746426e7bf606187f4ab1",
-    "role": "free",
-    "exp": null,
-    "generateCount": {
-      "daily": {
-        "date": "2026-12-26",
-        "count": 0
-      },
-      "weekly": {
-        "start": "",
-        "count": 0
-      },
-      "monthly": {
-        "month": "",
-        "count": 0
-      },
-      "total": 0
-    },
-    "createdAt": "2026-12-26T17:20:42.936Z",
-    "referralCode": "ADC9E146",
-    "referrals": [],
-    "referralCount": 0
-  },
-  {
     "username": "ddzima",
     "passwordHash": "845e09943de6090f3a48ab96433c283155160a986d7f7680ff519a8612ee426e",
     "role": "free",
