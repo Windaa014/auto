@@ -23,9 +23,10 @@
     "referralCode": "6F33DF86",
     "referrals": [
       "peee",
-      "Fariedd28"
+      "Fariedd28",
+      "yeye"
     ],
-    "referralCount": 2,
+    "referralCount": 3,
     "passwordChangedAt": "2026-12-29T09:44:57.765Z"
   },
   {
@@ -333,5 +334,33 @@
       "total": 4
     },
     "createdAt": "2026-12-30T09:32:07.342Z"
+  },
+  {
+    "username": "yeye",
+    "passwordHash": "6a29933046e6f08bb3792594dab64051bee09aac62f18cbe8ca3d78fb150f6f1",
+    "role": "premium",
+    "exp": "2027-01-02T10:42:58.120Z",
+    "referralCode": "3A3E2D95",
+    "referredBy": "admin",
+    "referrals": [],
+    "referralCount": 0,
+    "deviceId": "3D781C91C635FA19",
+    "deviceBoundAt": "2026-12-30T10:42:58.120Z",
+    "generateCount": {
+      "daily": {
+        "date": "2026-12-30",
+        "count": 0
+      },
+      "weekly": {
+        "start": "",
+        "count": 0
+      },
+      "monthly": {
+        "month": "",
+        "count": 0
+      },
+      "total": 0
+    },
+    "createdAt": "2026-12-30T10:42:58.120Z"
   }
 ]
