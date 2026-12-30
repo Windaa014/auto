@@ -30,31 +30,6 @@
     "passwordChangedAt": "2026-12-29T09:44:57.765Z"
   },
   {
-    "username": "azen",
-    "passwordHash": "6115108b467a3e8232d085b5d48dae786935009a12fb58c9f2855133e67d14dc",
-    "role": "free",
-    "exp": null,
-    "generateCount": {
-      "daily": {
-        "date": "2026-12-28",
-        "count": 0
-      },
-      "weekly": {
-        "start": "",
-        "count": 0
-      },
-      "monthly": {
-        "month": "",
-        "count": 0
-      },
-      "total": 0
-    },
-    "createdAt": "2026-12-28T17:02:08.626Z",
-    "referralCode": "FBFB0BCE",
-    "referrals": [],
-    "referralCount": 0
-  },
-  {
     "username": "kokopay",
     "passwordHash": "18e84e358201e5483d8b2c53926e6897e3e75fac4e0f814de8af1e73b6e68620",
     "role": "admin",
