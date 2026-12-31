@@ -24,9 +24,10 @@
     "referrals": [
       "peee",
       "Fariedd28",
-      "yeye"
+      "yeye",
+      "dapzy"
     ],
-    "referralCount": 3,
+    "referralCount": 4,
     "passwordChangedAt": "2026-12-29T09:44:57.765Z"
   },
   {
@@ -109,5 +110,33 @@
       "total": 0
     },
     "createdAt": "2026-12-30T10:42:58.120Z"
+  },
+  {
+    "username": "dapzy",
+    "passwordHash": "d39449154f3b380259f37126d8e1cd2b8c305992140c7deb67359c97752227e9",
+    "role": "premium",
+    "exp": "2027-01-03T10:53:17.915Z",
+    "referralCode": "AEE6CDEE",
+    "referredBy": "admin",
+    "referrals": [],
+    "referralCount": 0,
+    "deviceId": "CCDD5A23907C46D4",
+    "deviceBoundAt": "2026-12-31T10:53:17.915Z",
+    "generateCount": {
+      "daily": {
+        "date": "2026-12-31",
+        "count": 0
+      },
+      "weekly": {
+        "start": "",
+        "count": 0
+      },
+      "monthly": {
+        "month": "",
+        "count": 0
+      },
+      "total": 0
+    },
+    "createdAt": "2026-12-31T10:53:17.915Z"
   }
 ]
