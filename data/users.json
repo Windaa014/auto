@@ -25,9 +25,10 @@
       "peee",
       "Fariedd28",
       "yeye",
-      "dapzy"
+      "dapzy",
+      "fagasmoo"
     ],
-    "referralCount": 4,
+    "referralCount": 5,
     "passwordChangedAt": "2026-12-29T09:44:57.765Z"
   },
   {
@@ -138,5 +139,33 @@
       "total": 0
     },
     "createdAt": "2026-12-31T10:53:17.915Z"
+  },
+  {
+    "username": "fagasmoo",
+    "passwordHash": "7344f70afd9dab4ed94b14b55649d75a7448435203ad04b5f0851d561447f615",
+    "role": "premium",
+    "exp": "2027-01-05T09:56:08.878Z",
+    "referralCode": "4ADF062D",
+    "referredBy": "admin",
+    "referrals": [],
+    "referralCount": 0,
+    "deviceId": "748094CF5C512FC1",
+    "deviceBoundAt": "2027-01-02T09:56:08.879Z",
+    "generateCount": {
+      "daily": {
+        "date": "2027-01-02",
+        "count": 0
+      },
+      "weekly": {
+        "start": "",
+        "count": 0
+      },
+      "monthly": {
+        "month": "",
+        "count": 0
+      },
+      "total": 0
+    },
+    "createdAt": "2027-01-02T09:56:08.879Z"
   }
 ]
